@@ -1,0 +1,6 @@
+{
+  "name": "The Splitting Machine",
+  "description": "An interactive, visual guide to the Master Theorem for divide-and-conquer recurrences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
